@@ -32,7 +32,7 @@ use function Livewire\on;
 #[ExtensionMeta(
     name: 'Answers',
     description: 'Customers ask in their own words and get the answer from your own pages. And you see what nobody could answer.',
-    version: '1.0.0',
+    version: '1.0.1',
     author: 'Bloxent by Zrzur',
     url: 'https://github.com/bloxent/paymenter-answers',
     icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIxMCIgeT0iMTQiIHdpZHRoPSIxMDgiIGhlaWdodD0iNzgiIHJ4PSIxNiIgZmlsbD0iIzhFODdFMCIvPjxwYXRoIGQ9Ik0zMCA4OFYxMDdMNTIgODhaIiBmaWxsPSIjOEU4N0UwIiBzdHJva2U9IiM4RTg3RTAiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik01MCA0MkM1MCAzMSA1NyAyNyA2NCAyN1M3OSAzMSA3OSA0MUM3OSA1MSA2NCA1MSA2NCA2MSIgc3Ryb2tlPSIjRjJBQjYyIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiLz48Y2lyY2xlIGN4PSI2NCIgY3k9Ijc3IiByPSI2IiBmaWxsPSIjRjJBQjYyIi8+PC9zdmc+',
